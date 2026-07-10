@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أنتيكا كافيه | Antika Cafe</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        .font-vintage {
+            font-family: 'Amiri', serif;
+        }
+        /* Custom Vintage Color Variables for Tailwind */
+        :root {
+            --color-cream: #FDFBF7;
+            --color-cream-dark: #F5EFEB;
+            --color-espresso: #2C1A11;
+            --color-coffee: #4A3325;
+            --color-amber: #D97706;
+            --color-amber-light: #FBBF24;
+        }
+    </style>
+</head>
+<body class="bg-[#FDFBF7] text-[#2C1A11] antialiased selection:bg-[#D97706] selection:text-white">
+
+    <nav class="sticky top-0 z-50 bg-[#FDFBF7]/90 backdrop-blur-md border-b border-[#4A3325]/10 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <span class="text-2xl sm:text-3xl font-vintage font-bold tracking-wide text-[#2C1A11]">
+                        أنتيكا <span class="text-[#D97706]">كافيه</span>
+                    </span>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-reverse space-x-8">
+                    <a href="#home" class="text-[#4A3325] hover:text-[#D97706] font-medium transition-colors duration-200">الرئيسية</a>
+                    <a href="#about" class="text-[#4A3325] hover:text-[#D97706] font-medium transition-colors duration-200">عن أنتيكا</a>
+                    <a href="#menu" class="text-[#4A3325] hover:text-[#D97706] font-medium transition-colors duration-200">المنيو</a>
+                    <a href="#contact" class="text-[#4A3325] hover:text-[#D97706] font-medium transition-colors duration-200">تواصل معنا</a>
+                    <a href="tel:01210491673" class="bg-[#4A3325] text-[#FDFBF7] hover:bg-[#D97706] px-5 py-2.5 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg flex items-center gap-2">
+                        <span>اتصل بنا</span>
+                    </a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-[#2C1A11] hover:text-[#D97706] focus:outline-none p-2" aria-label="Toggle Menu">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-[#F5EFEB] border-b border-[#4A3325]/10 animate-fade-in">
+            <div class="px-2 pt-2 pb-4 space-y-1 sm:px-3 text-center">
+                <a href="#home" class="block px-3 py-3 rounded-md text-base font-medium text-[#4A3325] hover:bg-[#4A3325]/5 hover:text-[#D97706]">الرئيسية</a>
+                <a href="#about" class="block px-3 py-3 rounded-md text-base font-medium text-[#4A3325] hover:bg-[#4A3325]/5 hover:text-[#D97706]">عن أنتيكا</a>
+                <a href="#menu" class="block px-3 py-3 rounded-md text-base font-medium text-[#4A3325] hover:bg-[#4A3325]/5 hover:text-[#D97706]">المنيو</a>
+                <a href="#contact" class="block px-3 py-3 rounded-md text-base font-medium text-[#4A3325] hover:bg-[#4A3325]/5 hover:text-[#D97706]">تواصل معنا</a>
+                <a href="tel:01210491673" class="block mx-auto max-w-xs bg-[#4A3325] text-[#FDFBF7] text-center px-4 py-2.5 rounded-md font-semibold mt-4">01210491673</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative min-h-[calc(100vh-5rem)] flex items-center justify-center overflow-hidden bg-[#2C1A11] py-20">
+        <div class="absolute inset-0 bg-radial from-[#4A3325]/60 via-[#2C1A11]/95 to-[#2C1A11] z-10"></div>
+        
+        <div class="absolute inset-0 opacity-15 bg-cover bg-center mix-blend-overlay z-0" style="background-image: url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1920&q=80');"></div>
+
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-20">
+            <span class="inline-block text-[#D97706] border border-[#D97706]/30 px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide uppercase mb-6 bg-[#D97706]/5 backdrop-blur-sm animate-pulse">
+                ☕ مفتوح 24 ساعة طوال أيام الأسبوع
+            </span>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-vintage font-bold text-[#FDFBF7] leading-tight mb-6">
+                حيث يلتقي عبق <span class="text-[#D97706]">الماضي</span><br class="sm:hidden"> بمذاق <span class="text-[#D97706]">الحاضر</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg sm:text-xl text-[#FDFBF7]/80 mb-10 leading-relaxed font-light">
+                اهرب من صخب القاهرة إلى ركننا الدافئ في عين شمس. استمتع بأجواء كلاسيكية ساحرة تفوح برائحة البن الأصيل والجمعات التي لا تُنسى.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#menu" class="w-full sm:w-auto bg-[#D97706] hover:bg-[#FBBF24] text-[#2C1A11] font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5 text-lg">
+                    تصفح المنيو الكلاسيكي
+                </a>
+                <a href="#contact" class="w-full sm:w-auto border-2 border-[#FDFBF7]/30 hover:border-[#D97706] text-[#FDFBF7] hover:text-[#D97706] font-semibold px-8 py-4 rounded-xl transition-all duration-300 text-lg backdrop-blur-sm">
+                    موقعنا بالتفصيل
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-[#F5EFEB]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="flex items-center gap-3 text-[#D97706]">
+                        <span class="h-px w-8 bg-[#D97706]"></span>
+                        <span class="text-sm font-bold tracking-wider uppercase">أجواء أنتيكا</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-vintage font-bold text-[#2C1A11] leading-tight">
+                        أكثر من مجرد مقهى، <br><span class="text-[#D97706]">حكاية دافئة</span> تعيشها بكل حواسك
+                    </h2>
+                    <p class="text-[#4A3325]/90 leading-relaxed text-base sm:text-lg">
+                        في "أنتيكا كافيه"، صممنا كل ركن ليعيدك إلى الزمن الجميل. الجدران المبنية من الطوب العتيق، الإضاءة الصفراء الخافتة والمريحة للأعصاب، والديكورات الخشبية التقليدية تجعل من المكان الملاذ المثالي للعمل، الدراسة، أو مشاركة اللحظات السعيدة مع الأصدقاء.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 pt-4">
+                        <div class="p-4 bg-[#FDFBF7] rounded-xl border border-[#4A3325]/5 shadow-sm">
+                            <span class="text-2xl block mb-1">🧱</span>
+                            <h4 class="font-bold text-[#2C1A11]">ديكور عتيق</h4>
+                            <p class="text-xs text-[#4A3325]/70 mt-1">طوب حراري وأخشاب تقليدية</p>
+                        </div>
+                        <div class="p-4 bg-[#FDFBF7] rounded-xl border border-[#4A3325]/5 shadow-sm">
+                            <span class="text-2xl block mb-1">🛋️</span>
+                            <h4 class="font-bold text-[#2C1A11]">جلسات مريحة</h4>
+                            <p class="text-xs text-[#4A3325]/70 mt-1">مهيأة للتجمعات الطويلة والألعاب</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-12 gap-4">
+                    <div class="col-span-8 overflow-hidden rounded-2xl shadow-md group">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Warm Cafe Interior" class="w-full h-64 sm:h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="col-span-4 overflow-hidden rounded-2xl shadow-md group">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80" alt="Vintage Espresso" class="w-full h-64 sm:h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="col-span-4 overflow-hidden rounded-2xl shadow-md group">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80" alt="Pouring Coffee" class="w-full h-48 sm:h-60 object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="col-span-8 overflow-hidden rounded-2xl shadow-md group">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80" alt="Cozy setup" class="w-full h-48 sm:h-60 object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-24 bg-[#FDFBF7]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="flex justify-center items-center gap-3 text-[#D97706] mb-3">
+                    <span class="h-px w-6 bg-[#D97706]"></span>
+                    <span class="text-sm font-bold tracking-wider uppercase">قائمة المشروبات والمزاج</span>
+                    <span class="h-px w-6 bg-[#D97706]"></span>
+                </div>
+                <h2 class="text-3xl sm:text-5xl font-vintage font-bold text-[#2C1A11]">منيو أنتيكا المختار</h2>
+                <p class="text-[#4A3325]/70 mt-4">اخترنا لك أجود أنواع البن والمشروبات التقليدية المحضرة بكل حب وعناية لضبط مزاجك في أي وقت.</p>
+            </div>
+
+            <div class="flex justify-center mb-12 p-1.5 bg-[#F5EFEB] rounded-xl max-w-md mx-auto border border-[#4A3325]/5">
+                <button onclick="switchTab('hot')" id="tab-hot" class="menu-tab w-full py-2.5 rounded-lg text-sm font-bold transition-all duration-300 bg-[#4A3325] text-[#FDFBF7] shadow-sm">
+                    مشروبات ساخنة
+                </button>
+                <button onclick="switchTab('cold')" id="tab-cold" class="menu-tab w-full py-2.5 rounded-lg text-sm font-bold transition-all duration-300 text-[#4A3325] hover:text-[#D97706]">
+                    مشروبات باردة
+                </button>
+                <button onclick="switchTab('hookah')" id="tab-hookah" class="menu-tab w-full py-2.5 rounded-lg text-sm font-bold transition-all duration-300 text-[#4A3325] hover:text-[#D97706]">
+                    شيشة ومزاج
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="menu-category hot-items contents">
+                    <div class="bg-[#F5EFEB]/50 border border-[#4A3325]/5 p-6 rounded-2xl shadow-xs hover:shadow-md hover:bg-[#F5EFEB] transition-all duration-300 flex flex-col justify-between group">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h3 class="text-xl font-bold text-[#2C1A11] group-hover:text-[#D97706] transition-colors">قهوة تركي (دبل)</h3>
+                            <span class="bg-[#4A3325]/10 text-[#4A3325] px-3 py-1 rounded-md text-sm font-bold">Premium</span>
+                        </div>
+                        <p class="text-sm text-[#4A3325]/80 mb-4 leading-relaxed">بن برازيلي فاخر محوج أو سادة، محضر على الرمالة التقليدية لمذاق غني ومثالي.</p>
+                        <div class="border-t border-[#4A3325]/10 pt-3 flex justify-between items-center text-xs text-[#4A3325]/60 font-medium">
+                            <span>النوع: رمالة أصيلة</span>
+                            <span>متوفر دائماً</span>
+                        </div>
+                    </div>
+                    <div class="bg-[#F5EFEB]/50 border border-[#4A3325]/5 p-6 rounded-2xl shadow-xs hover:shadow-md hover:bg-[#F5EFEB] transition-all duration-300 flex flex-col justify-between group">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h3 class="text-xl font-bold text-[#2C1A11] group-hover:text-[#D97706] transition-colors">شاي أنتيكا زردة</h3>
+                            <span class="bg-[#D97706]/10 text-[#D97706] px-3 py-1 rounded-md text-sm font-bold">متميز</span>
+                        </div>
+                        <p class="text-sm text-[#4A3325]/80 mb-4 leading-relaxed">شاي أسود ثقيل مُحضر على الفحم البطيء مع أوراق النعناع الطازج أو الحبق.</p>
+                        <div class="border-t border-[#4A3325]/10 pt-3 flex justify-between items-center text-xs text-[#4A3325]/60 font-medium">
+                            <span>النوع: شاي فحم</span>
+                            <span>طلب شائع</span>
+                        </div>
+                    </div>
+                    <div class="bg-[#F5EFEB]/50 border border-[#4A3325]/5 p-6 rounded-2xl shadow-xs hover:shadow-md hover:bg-[#F5EFEB] transition-all duration-300 flex flex-col justify-between group">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h3 class="text-xl font-bold text-[#2C1A11] group-hover:text-[#D97706] transition-colors">سحلب بالمكسرات</h3>
+                            <span class="bg-[#4A3325]/10 text-[#4A3325] px-3 py-1 rounded-md text-sm font-bold">شتوي</span>
+                        </div>
+                        <p class="text-sm text-[#4A3325]/80 mb-4 leading-relaxed">سحلب غني كريمي مغطى بطبقة سخية من الفستق، اللوز، الكاجو، والزبيب مع القرفة.</p>
+                        <div class="border-t border-[#4A3325]/10 pt-3 flex justify-between items-center text-xs text-[#4A3325]/60 font-medium">
+                            <span>الإضافات: مكسرات فاخرة</span>
+                            <span>قوام غني</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category cold-items hidden contents">
+                    <div class="bg-[#F5EFEB]/50 border border-[#4A3325]/5 p-6 rounded-2xl shadow-xs hover:shadow-md hover:bg-[#F5EFEB] transition-all duration-300 flex flex-col justify-between group">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h3 class="text-xl font-bold text-[#2C1A11] group-hover:text-[#D97706] transition-colors">أيس سبانش لاتيه</h3>
+                            <span class="bg-[#4A3325]/10 text-[#4A3325] px-3 py-1 rounded-md text-sm font-bold">بست سيلر</span>
+                        </div>
+                        <p class="text-sm text-[#4A3325]/80 mb-4 leading-relaxed">إسبريسو غني مع الحليب البارد المكثف والمحلى يقدم مع قطع الثلج المنعشة.</p>
+                        <div class="border-t border-[#4A3325]/10 pt-3 flex justify-between items-center text-xs text-[#4A3325]/60 font-medium">
+                            <span>الحجم: لارج</span>
+                            <span>انتعاش خالص</span>
+                        </div>
+                    </div>
+                    <div class="bg-[#F5EFEB]/50 border border-[#4A3325]/5 p-6 rounded-2xl shadow-xs hover:shadow-md hover:bg-[#F5EFEB] transition-all duration-300 flex flex-col justify-between group">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h3 class="text-xl font-bold text-[#2C1A11] group-hover:text-[#D97706] transition-colors">ليمون نعناع فريش</h3>
+                            <span class="bg-[#4A3325]/10 text-[#4A3325] px-3 py-1 rounded-md text-sm font-bold">طبيعي</span>
+                        </div>
+                        <p class="text-sm text-[#4A3325]/80 mb-4 leading-relaxed">عصير ليمون طازج ومصفى يضرب في الخلاط مع أوراق النعناع الأخضر المنعش والثلج.</p>
+                        <div class="border-t border-[#4A3325]/10 pt-3 flex justify-between items-center text-xs text-[#4A3325]/60 font-medium">
+                            <span>المكونات: طازجة 100%</span>
+                            <span>صيفي</span>
+                        </div>
+                    </div>
+                    <div class="bg-[#F5EFEB]/50 border border-[#4A3325]/5 p-6 rounded-2xl shadow-xs hover:shadow-md hover:bg-[#F5EFEB] transition-all duration-300 flex flex-col justify-between group">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h3 class="text-xl font-bold text-[#2C1A11] group-hover:text-[#D97706] transition-colors">أنتيكا ميكس سموذي</h3>
+                            <span class="bg-[#D97706]/10 text-[#D97706] px-3 py-1 rounded-md text-sm font-bold">خاص</span>
+                        </div>
+                        <p class="text-sm text-[#4A3325]/80 mb-4 leading-relaxed">خلطة سرية من الفواكه الاستوائية الطازجة مع لمسة كافيه أنتيكا السحرية.</p>
+                        <div class="border-t border-[#4A3325]/10 pt-3 flex justify-between items-center text-xs text-[#4A3325]/60 font-medium">
+                            <span>خلطة سرية</span>
+                            <span>مليء بالطاقة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-category hookah-items hidden contents">
+                    <div class="bg-[#F5EFEB]/50 border border-[#4A3325]/5 p-6 rounded-2xl shadow-xs hover:shadow-md hover:bg-[#F5EFEB] transition-all duration-300 flex flex-col justify-between group">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h3 class="text-xl font-bold text-[#2C1A11] group-hover:text-[#D97706] transition-colors">شيشة تفاحتين فاخر</h3>
+                            <span class="bg-[#4A3325]/10 text-[#4A3325] px-3 py-1 rounded-md text-sm font-bold">تقليدي</span>
+                        </div>
+                        <p class="text-sm text-[#4A3325]/80 mb-4 leading-relaxed">المعسل المصري التقليدي الفاخر بنكهة التفاحتين مع فحم عالي الجودة مستدام التوهج.</p>
+                        <div class="border-t border-[#4A3325]/10 pt-3 flex justify-between items-center text-xs text-[#4A3325]/60 font-medium">
+                            <span>الفحم: طبيعي مميز</span>
+                            <span>مزاج عالي</span>
+                        </div>
+                    </div>
+                    <div class="bg-[#F5EFEB]/50 border border-[#4A3325]/5 p-6 rounded-2xl shadow-xs hover:shadow-md hover:bg-[#F5EFEB] transition-all duration-300 flex flex-col justify-between group">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h3 class="text-xl font-bold text-[#2C1A11] group-hover:text-[#D97706] transition-colors">شيشة ميكس بلوبيري وعلكة</h3>
+                            <span class="bg-[#D97706]/10 text-[#D97706] px-3 py-1 rounded-md text-sm font-bold">حديث</span>
+                        </div>
+                        <p class="text-sm text-[#4A3325]/80 mb-4 leading-relaxed">نكهة باردة وعصرية تجمع عصير التوت الأزرق المركز مع نكهة العلكة المنعشة.</p>
+                        <div class="border-t border-[#4A3325]/10 pt-3 flex justify-between items-center text-xs text-[#4A3325]/60 font-medium">
+                            <span>النكهة: باردة وممتدة</span>
+                            <span>شبابي</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-12 bg-[#F5EFEB] border-r-4 border-[#D97706] p-4 rounded-l-xl text-center md:text-right max-w-2xl mx-auto">
+                <p class="text-sm text-[#4A3325] font-semibold">
+                    💡 هل تبحث عن نكهة معينة؟ منيو أنتيكا يحتوي على أكثر من 80 صنفاً من المشروبات والمأكولات الخفيفة. شرفنا بزيارتك لاستكشاف القائمة كاملة!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-[#2C1A11] text-[#FDFBF7]/90 pt-20 pb-10 border-t border-[#D97706]/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-[#FDFBF7]/10">
+                
+                <div class="lg:col-span-4 space-y-4">
+                    <h3 class="text-3xl font-vintage font-bold text-[#FDFBF7]">أنتيكا <span class="text-[#D97706]">كافيه</span></h3>
+                    <p class="text-sm text-[#FDFBF7]/70 leading-relaxed">
+                        مكانك الدافئ في قلب عين شمس، يجمع بين كلاسيكية الديكور وجودة المشروبات لنقدم لك تجربة مريحة واستثنائية على مدار الـ 24 ساعة.
+                    </p>
+                    <div class="pt-2">
+                        <span class="inline-flex items-center gap-2 bg-[#D97706]/20 text-[#D97706] border border-[#D97706]/30 px-3 py-1 rounded-md text-xs font-semibold">
+                            🟢 متاح لاستقبالكم الآن (24 ساعة)
+                        </span>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 space-y-4">
+                    <h4 class="text-lg font-bold text-[#D97706] flex items-center gap-2">
+                        📍 العنوان والتفاصيل
+                    </h4>
+                    <ul class="space-y-3 text-sm text-[#FDFBF7]/80">
+                        <li class="flex items-start gap-2">
+                            <span class="text-[#D97706] shrink-0">📍</span>
+                            <span>ممر السيد أبو النجا، حلمية النعام، عين شمس، محافظة القاهرة.</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-[#D97706]">⏰</span>
+                            <span>ساعات العمل: مفتوح 24 ساعة (طوال أيام الأسبوع)</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-[#D97706]">📞</span>
+                            <span>رقم الهاتف المباشر: <a href="tel:01210491673" class="hover:underline text-[#D97706] font-bold tracking-wide">01210491673</a></span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3 space-y-4 flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-lg font-bold text-[#D97706] mb-3">📱 اطلب أو استفسر</h4>
+                        <p class="text-xs text-[#FDFBF7]/60 leading-relaxed mb-4">اضغط على الزر بالأسفل للاتصال المباشر بإدارة الكافيه لحجز طاولة أو الاستفسار.</p>
+                    </div>
+                    <a href="tel:01210491673" class="w-full bg-[#D97706] hover:bg-[#FBBF24] text-[#2C1A11] font-bold text-center py-3.5 rounded-xl transition-all duration-300 shadow-md flex items-center justify-center gap-2 text-lg">
+                        <span>📞 اتصل بنا الآن</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-[#FDFBF7]/50">
+                <p>© 2026 أنتيكا كافيه. جميع الحقوق محفوظة - مستخرج من البيانات الرسمية للموقع.</p>
+                <div class="flex gap-4">
+                    <a href="#home" class="hover:text-[#D97706] transition-colors">العودة لأعلى ↑</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- 1. Responsive Sticky Navbar Scroll Styling ---
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg', 'bg-[#FDFBF7]', 'py-1');
+                nav.classList.remove('bg-[#FDFBF7]/90', 'py-0');
+            } else {
+                nav.classList.remove('shadow-lg', 'py-1');
+                nav.classList.add('bg-[#FDFBF7]/90');
+            }
+        });
+
+        // --- 2. Mobile Menu Mobile Toggle Mechanics ---
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            
+            // Toggle icon structure between Hamburger and Cross (X)
+            if(mobileMenu.classList.contains('hidden')) {
+                menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            } else {
+                menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+            }
+        });
+
+        // Close mobile menu smoothly when clicking a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            });
+        });
+
+        // --- 3. Elegant Menu Category Switcher Logic ---
+        function switchTab(category) {
+            // Pick up all category wrapper containers
+            const categories = document.querySelectorAll('.menu-category');
+            categories.forEach(cat => cat.classList.add('hidden'));
+
+            // De-activate all selected active tab visual states
+            const tabs = document.querySelectorAll('.menu-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-[#4A3325]', 'text-[#FDFBF7]', 'shadow-sm');
+                tab.classList.add('text-[#4A3325]', 'hover:text-[#D97706]');
+            });
+
+            // Target selected items and bring them forward smoothly
+            if (category === 'hot') {
+                document.querySelector('.hot-items').classList.remove('hidden');
+                document.getElementById('tab-hot').classList.add('bg-[#4A3325]', 'text-[#FDFBF7]', 'shadow-sm');
+            } else if (category === 'cold') {
+                document.querySelector('.cold-items').classList.remove('hidden');
+                document.getElementById('tab-cold').classList.add('bg-[#4A3325]', 'text-[#FDFBF7]', 'shadow-sm');
+            } else if (category === 'hookah') {
+                document.querySelector('.hookah-items').classList.remove('hidden');
+                document.getElementById('tab-hookah').classList.add('bg-[#4A3325]', 'text-[#FDFBF7]', 'shadow-sm');
+            }
+        }
+    </script>
+</body>
+</html>
